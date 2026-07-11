@@ -18,9 +18,9 @@ I'm an Electrical Engineering student who ended up falling for software — spec
 
 Most of my work lives in the **.NET ecosystem**: ASP.NET Core Web APIs, Entity Framework Core, PostgreSQL — with **React + TypeScript** on the front. I care about the things that don't show up in a demo: proper authentication, tenant isolation, clean service layers, and code that the next person can read.
 
+- 💼 Working as a **developer** while finishing my degree
 - 🔭 Currently building **multi-tenant SaaS applications** with ASP.NET Core
 - 🌱 Digging deeper into **software architecture**, **design patterns** and **application security**
-- 🎯 Looking for **internship / junior developer** opportunities
 - 📫 Reach me at **dinoruznic77@gmail.com**
 
 ---
@@ -81,9 +81,9 @@ A **production-oriented multi-tenant SaaS platform** for barber shops and appoin
 
 ---
 
-### 💰 [Expense Tracker](https://github.com/dinoruznic/Expense-Tracker)
+### 💰 [Expense Tracker API](https://github.com/dinoruznic/ExpenseTracker)
 
-Full-stack expense tracking application with a separated backend API and frontend client.
+REST API for personal expense tracking, with a separated backend and frontend client.
 
 `C#` `ASP.NET Core` `REST API`
 
@@ -97,21 +97,12 @@ A hands-on exploration of API security — authentication flows, authorization p
 
 ---
 
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dinoruznic&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinoruznic&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" height="165"/>
-</p>
-
----
-
 ## What I'm Working On
 
 ```csharp
 public class Dino
 {
-    public string Role      => "Backend Developer in the making";
+    public string Role      => "Backend Developer";
     public string[] Focus   => ["Clean architecture", "API security", "Multi-tenancy"];
     public string Learning  => "Design patterns & system design";
     public string FunFact   => "Electrical engineering taught me to debug before I ever wrote code.";

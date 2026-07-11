@@ -8,7 +8,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Focus-Backend_Development-512BD4?style=flat-square" alt="Focus"/>
   <img src="https://img.shields.io/badge/Stack-.NET_%2B_React-61DAFB?style=flat-square" alt="Stack"/>
-  <img src="https://img.shields.io/badge/Open_to-Internships-success?style=flat-square" alt="Open to"/>
 </p>
 
 ---

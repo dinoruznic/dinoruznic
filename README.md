@@ -89,14 +89,6 @@ REST API for personal expense tracking, with a separated backend and frontend cl
 
 ---
 
-### 🔐 Secure REST API Demo
-
-A hands-on exploration of API security — authentication flows, authorization policies and hardening practices in ASP.NET Core.
-
-`C#` `ASP.NET Core` `Security`
-
----
-
 ## What I'm Working On
 
 ```csharp

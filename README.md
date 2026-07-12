@@ -21,10 +21,20 @@ My core is **backend engineering**: REST APIs, relational data modelling, authen
 
 On the frontend I work with **React + TypeScript**, and I'm currently picking up **Angular**.
 
+```csharp
+public class Dino
+{
+    public string   Role         => "Backend Developer";
+    public string[] Ecosystems   => [".NET", "JVM (in progress)"];
+    public string[] Focus        => ["Clean architecture", "API security", "Multi-tenancy"];
+    public string[] Learning     => ["Java & Spring Boot", "Angular", "System design"];
+    public string   Philosophy   => "Frameworks are dialects. Principles are the language.";
+    public string   FunFact      => "Electrical engineering taught me to debug before I ever wrote code.";
+}
+```
+
 - 💼 Working as a **developer** while finishing my degree
 - 🔭 Building **multi-tenant SaaS applications** and REST APIs
-- 🌱 Currently learning **Java / Spring Boot** and **Angular**
-- 🎯 Interested in **software architecture**, **design patterns** and **application security**
 - 📫 Reach me at **dinoruznic77@gmail.com**
 
 ---
@@ -104,7 +114,7 @@ REST API for personal expense tracking — budgets, categories and a dashboard, 
 
 ## Currently Learning
 
-Expanding beyond a single ecosystem — the goal is to be able to reach for the right tool, not just the familiar one.
+Expanding beyond a single ecosystem — the goal is to reach for the right tool, not just the familiar one.
 
 | | |
 |---|---|

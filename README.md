@@ -1,13 +1,14 @@
 <h1 align="center">Hi, I'm Dino 👋</h1>
 
 <p align="center">
-  <b>Electrical Engineering Student · Full-Stack Developer</b><br/>
+  <b>Electrical Engineering Student · Backend-Focused Full-Stack Developer</b><br/>
   <sub>Bosnia and Herzegovina 🇧🇦</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Backend_Development-512BD4?style=flat-square" alt="Focus"/>
-  <img src="https://img.shields.io/badge/Stack-.NET_%2B_React-61DAFB?style=flat-square" alt="Stack"/>
+  <img src="https://img.shields.io/badge/Focus-Backend_&_APIs-2F6FEB?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Ecosystems-.NET_%7C_JVM-7B61FF?style=flat-square" alt="Ecosystems"/>
+  <img src="https://img.shields.io/badge/Always-Learning-2EA043?style=flat-square" alt="Learning"/>
 </p>
 
 ---
@@ -16,31 +17,42 @@
 
 I'm an Electrical Engineering student who ended up falling for software — specifically for the part where you take a messy real-world process and turn it into a system that actually holds up under load.
 
-Most of my work lives in the **.NET ecosystem**: ASP.NET Core Web APIs, Entity Framework Core, PostgreSQL — with **React + TypeScript** on the front. I care about the things that don't show up in a demo: proper authentication, tenant isolation, clean service layers, and code that the next person can read.
+My core is **backend engineering**: REST APIs, relational data modelling, authentication and authorization, clean service layers. I started in the **.NET ecosystem** and I'm now working my way into the **JVM side** with Java and Spring — because the principles that matter (architecture, security, separation of concerns) travel across stacks, and the frameworks are just dialects.
+
+On the frontend I work with **React + TypeScript**, and I'm currently picking up **Angular**.
 
 - 💼 Working as a **developer** while finishing my degree
-- 🔭 Currently building **multi-tenant SaaS applications** with ASP.NET Core
-- 🌱 Digging deeper into **software architecture**, **design patterns** and **application security**
+- 🔭 Building **multi-tenant SaaS applications** and REST APIs
+- 🌱 Currently learning **Java / Spring Boot** and **Angular**
+- 🎯 Interested in **software architecture**, **design patterns** and **application security**
 - 📫 Reach me at **dinoruznic77@gmail.com**
 
 ---
 
 ## Tech Stack
 
-### Backend
+### Languages
 <p>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+</p>
+
+### Backend
+<p>
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
   <img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
 
 ### Frontend
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular"/>
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
 </p>
@@ -56,6 +68,7 @@ Most of my work lives in the **.NET ecosystem**: ASP.NET Core Web APIs, Entity F
 ### Tools
 <p>
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
+  <img src="https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white" alt="Rider"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
@@ -83,23 +96,22 @@ A **production-oriented multi-tenant SaaS platform** for barber shops and appoin
 
 ### 💰 [Expense Tracker API](https://github.com/dinoruznic/ExpenseTracker)
 
-REST API for personal expense tracking, with a separated backend and frontend client.
+REST API for personal expense tracking — budgets, categories and a dashboard, with a separated backend and frontend client.
 
-`C#` `ASP.NET Core` `REST API`
+`C#` `ASP.NET Core` `REST API` `Docker`
 
 ---
 
-## What I'm Working On
+## Currently Learning
 
-```csharp
-public class Dino
-{
-    public string Role      => "Backend Developer";
-    public string[] Focus   => ["Clean architecture", "API security", "Multi-tenancy"];
-    public string Learning  => "Design patterns & system design";
-    public string FunFact   => "Electrical engineering taught me to debug before I ever wrote code.";
-}
-```
+Expanding beyond a single ecosystem — the goal is to be able to reach for the right tool, not just the familiar one.
+
+| | |
+|---|---|
+| ☕ **Java / Spring Boot** | Bringing my backend experience across to the JVM |
+| 🅰️ **Angular** | Adding a second frontend framework alongside React |
+| 🏛️ **Architecture & patterns** | Clean architecture, DDD concepts, system design |
+| 🔐 **Application security** | Auth flows, threat modelling, secure API design |
 
 ---
 

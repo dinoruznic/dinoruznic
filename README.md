@@ -33,7 +33,7 @@ public class Dino
 }
 ```
 
-- 💼 Working as a **developer** while finishing my degree
+- 💼 Trying to be a **developer** while finishing my degree
 - 🔭 Building **multi-tenant SaaS applications** and REST APIs
 - 📫 Reach me at **dinoruznic77@gmail.com**
 

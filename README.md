@@ -137,6 +137,19 @@ Expanding beyond a single ecosystem — the goal is to reach for the right tool,
 
 ---
 
+## GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dinoruznic&show_icons=true&hide_border=true&theme=tokyonight" alt="Dino's GitHub stats" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinoruznic&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dinoruznic&hide_border=true&theme=tokyonight" alt="GitHub streak"/>
+</p>
+
+---
+
 ## Get in Touch
 
 <p align="center">

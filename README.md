@@ -17,7 +17,7 @@
 
 I'm an Electrical Engineering student who ended up falling for software — specifically for the part where you take a messy real-world process and turn it into a system that actually holds up under load.
 
-My core is **backend engineering**: REST APIs, relational data modelling, authentication and authorization, clean service layers. I started in the **.NET ecosystem** and I'm now working my way into the **JVM side** with Java and Spring — because the principles that matter (architecture, security, separation of concerns) travel across stacks, and the frameworks are just dialects.
+My core is **backend engineering**: REST APIs, relational data modelling, authentication and authorization, clean service layers. I started in the **.NET ecosystem** and I'm now building on the **JVM side** with Java and Spring Boot — because the principles that matter (architecture, security, separation of concerns) travel across stacks, and the frameworks are just dialects.
 
 On the frontend I work with **React + TypeScript**, and I'm currently picking up **Angular**.
 
@@ -25,16 +25,16 @@ On the frontend I work with **React + TypeScript**, and I'm currently picking up
 public class Dino
 {
     public string   Role         => "Backend Developer";
-    public string[] Ecosystems   => [".NET", "JVM (in progress)"];
+    public string[] Ecosystems   => [".NET", "JVM"];
     public string[] Focus        => ["Clean architecture", "API security", "Multi-tenancy"];
-    public string[] Learning     => ["Java & Spring Boot", "Angular", "System design"];
+    public string[] Learning     => ["Spring Boot", "Angular", "System design"];
     public string   Philosophy   => "Frameworks are dialects. Principles are the language.";
     public string   FunFact      => "Electrical engineering taught me to debug before I ever wrote code.";
 }
 ```
 
 - 💼 Trying to be a **developer** while finishing my degree
-- 🔭 Building **multi-tenant SaaS applications** and REST APIs
+- 🔭 Building **multi-tenant SaaS applications**, REST APIs and real-time systems
 - 📫 Reach me at **dinoruznic77@gmail.com**
 
 ---
@@ -55,7 +55,7 @@ public class Dino
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
   <img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="EF Core"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST"/>
+  <img src="https://img.shields.io/badge/Liquibase-2962FF?style=for-the-badge&logo=liquibase&logoColor=white" alt="Liquibase"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
 </p>
 
@@ -78,8 +78,8 @@ public class Dino
 ### Tools
 <p>
   <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio"/>
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA"/>
   <img src="https://img.shields.io/badge/Rider-000000?style=for-the-badge&logo=rider&logoColor=white" alt="Rider"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
 </p>
 
@@ -88,7 +88,6 @@ public class Dino
 ## Featured Projects
 
 ### 💈 [Barber Shop Management System](https://github.com/dinoruznic/BarberShop)
-
 A **production-oriented multi-tenant SaaS platform** for barber shops and appointment-based businesses. Multiple shops run on a single instance with strict data isolation between them.
 
 **Highlights:**
@@ -104,8 +103,21 @@ A **production-oriented multi-tenant SaaS platform** for barber shops and appoin
 
 ---
 
-### 💰 [Expense Tracker API](https://github.com/dinoruznic/ExpenseTracker)
+### 🎮 [EsportsHub](https://github.com/dinoruznic/EsportsHub)
+An **eSports tournament platform** for League of Legends (multi-game ready) — a player transfer market, tournaments with live brackets, and real-time match tracking. My first serious project on the **JVM**.
 
+**Highlights:**
+- Generic multi-game domain model — adding a game is a row, not a schema change
+- Database schema fully versioned with **Liquibase** migrations
+- Event + broadcast architecture: bracket, referee input and in-game data over one **WebSocket** layer
+- **State machines** for match & tournament lifecycles
+- Classic design patterns mapped to real components — Strategy, Builder, Facade, Observer
+
+`Java` `Spring Boot` `PostgreSQL` `Liquibase` `Docker` `WebSocket` `Angular`
+
+---
+
+### 💰 [Expense Tracker API](https://github.com/dinoruznic/ExpenseTracker)
 REST API for personal expense tracking — budgets, categories and a dashboard, with a separated backend and frontend client.
 
 `C#` `ASP.NET Core` `REST API` `Docker`
@@ -118,7 +130,7 @@ Expanding beyond a single ecosystem — the goal is to reach for the right tool,
 
 | | |
 |---|---|
-| ☕ **Java / Spring Boot** | Bringing my backend experience across to the JVM |
+| ☕ **Java / Spring Boot** | Applying my backend experience on the JVM — currently building EsportsHub |
 | 🅰️ **Angular** | Adding a second frontend framework alongside React |
 | 🏛️ **Architecture & patterns** | Clean architecture, DDD concepts, system design |
 | 🔐 **Application security** | Auth flows, threat modelling, secure API design |
